@@ -2,9 +2,9 @@
 	"schemaVersion": 1,
 	"modules": [
 		{
-			"id": "hello-world",
-			"title": "Hello, World",
-			"description": "Basic java hello world project",
+			"id": "intro",
+			"title": "Module 01 - Course Introduction",
+			"description": "Provides important information about Coderunner and the various utilities used during this course.",
 			"subdir": "modules/intro",
 			"kind": "robot",
 			"order": 10
