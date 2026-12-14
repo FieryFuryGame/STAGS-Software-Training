@@ -5,7 +5,7 @@
 			"id": "intro",
 			"title": "Module 01 - Course Introduction",
 			"description": "Provides important information about Coderunner and the various utilities used during this course.",
-			"subdir": "modules/intro",
+			"subdir": "intro",
 			"kind": "robot",
 			"order": 10
 		}
