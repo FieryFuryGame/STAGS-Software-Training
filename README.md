@@ -4,7 +4,7 @@
 This course was created to teach students of FRC Team 1262 robot programming. We will go through subsystem structure, command-based programming, motor control, and autonomous modes. By the end of this course, you should have the knowledge needed to program an FRC robot.
 
 ## Setup
-The course is run inside of a program named [Coderunner](https://mathewdunne.github.io/CodeRunner/). The software allows you to go through these lesson modules inside your browser, with a code editor and robot sim. If you have any issues installing or running anything, please speak with a mentor.
+The course is run inside of a program named [Coderunner](https://mathewdunne.github.io/CodeRunner/). The software allows you to go through these lesson modules inside your browser, with a code editor and robot sim. **If you have any issues installing or running anything, please speak with a mentor.**
 
 ### Installation
 1. Begin by installing [Docker Desktop](https://docs.docker.com/get-docker/desktop/). This will be used to run everything.
@@ -25,10 +25,18 @@ CODERUNNER_DOCKER_GID=$(stat -c '%g' /var/run/docker.sock) CODERUNNER_DEMO_MODE=
 set "CODERUNNER_DEMO_MODE=1" && docker compose up
 ```
 
-5. After this point, you can open Docker Desktop and start Coderunner, which will now be listed in **Containers**. This is much easier. I would recommend stopping Coderunner from Docker Desktop and then restarting it from here.
+5. After this point, you can open Docker Desktop and start Coderunner, which will now be listed in **Containers**. This is much easier. Stop Coderunner, then navigate to the directory that you cloned the files to. We need to configure Coderunner to link to these lesson files.
 
-6. To view the Coderunner interface in your browser, go to http://localhost:4000. In some cases, a mentor may host Coderunner from their device and allow students to join. They will provide a link in this case.
+6. Rename the '.env.example' to '.env'. Open the file in notepad, and find this line:
+```
+# LESSONS_CATALOG_REPO=mathewdunne/coderunner-lessons   # owner/repo or full https URL
+```
 
-7. When opening the Coderunner interface for the first time, you will be asked what project you want to open. There is an option to import a team project. Copy the [link](https://github.com/FieryFuryGame/STAGS-Software-Training) to this repository, and paste it into the text field. This will give you access to each module.
+7. Replace it with this (make sure to remove the hashtag):
+```
+LESSONS_CATALOG_REPO=FieryFuryGame/STAGS-Software-Training   # owner/repo or full https URL
+```
+
+8. Save the file, and start Coderunner.
 
 ## Good Luck!
