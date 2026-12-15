@@ -2,7 +2,6 @@
 We're now at the point where we can begin adding actual control code to our robot. Of course, we need motors! We use Kraken x60s and Kraken x44s. In code, these are referred to as ``TalonFX`` motors, because this is the firmware they run. You can initialize a TalonFX motor like this:
 
 ```java
-// Real
 TalonFX motor = new TalonFX(11, new CANBus("rio"));
 ```
 
@@ -50,7 +49,7 @@ Taking from the YAGSL documentation, this is what those values mean generally:
 
 > - **P:** If you're not where you want to be, get there.
 > - **I:** If you haven't been where you want to be for a long time, get there faster.
-> - **D:** If you're getting close to where you want to be, slow down.<sup>1</sup>
+> - **D:** If you're getting close to where you want to be, slow down.(1)
 
 Each slot has a few extra values, being V (Velocity), A (Acceleration), S (Static Friction), and G (Gravity). These will have different impacts depending on the type of control (which is why we have multiple slots).
 
@@ -117,7 +116,7 @@ PositionVoltage position = new PositionVoltage(0.0).withSlot(0);
 motor.setControl(position.withPosition(62.85));
 ```
 
-2. **MotionMagicVoltage**: Motion Magic is a type of motion profiling for TalonFX motors. It works very similarly to PositionVoltage in code, except that you can specify a Cruise Velocity (Maximum Velocity in rps), Acceleration (rps/s), and Jerk (smooths motion by fighting acceleration, optional). Where PositionVoltage races to the end position, MotionMagicVoltage results in a very smooth and consistent path to the end position, making it really good for mechanisms like elevators.<sup>2</sup>
+2. **MotionMagicVoltage**: Motion Magic is a type of motion profiling for TalonFX motors. It works very similarly to PositionVoltage in code, except that you can specify a Cruise Velocity (Maximum Velocity in rps), Acceleration (rps/s), and Jerk (smooths motion by fighting acceleration, optional). Where PositionVoltage races to the end position, MotionMagicVoltage results in a very smooth and consistent path to the end position, making it really good for mechanisms like elevators.(2)
 
 ```java
 MotionMagicConfigs mmConfig = new MotionMagicConfigs();
@@ -143,7 +142,7 @@ follower.setControl(followerControl); // This follower will run the opposite dir
 ```
 
 ## SmartDashboard
-It's important as a programmer to understand what the robot is trying to do. Being able to see motor speed and position helps. SmartDashboard is a way to send this information. In AdvantageScope, the values would appear in the left sidebar in the SmartDashboard path. Note: In 2027, SmartDashboard will be replaced with the Telemetry API. Then, you will be able to type ``Telemetry.log("name", value);``<sup>3</sup>
+It's important as a programmer to understand what the robot is trying to do. Being able to see motor speed and position helps. SmartDashboard is a way to send this information. In AdvantageScope, the values would appear in the left sidebar in the SmartDashboard path. Note: In 2027, SmartDashboard will be replaced with the Telemetry API. Then, you will be able to type ``Telemetry.log("name", value);``(3)
 
 ```java
 SmartDashboard.putNumber("Motor Position", motor.getPosition().getValueAsDouble());

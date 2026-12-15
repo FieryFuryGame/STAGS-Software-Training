@@ -41,7 +41,7 @@ In Robot.java, there are functions that will run on mode changes, or while a mod
 
 ``robotPeriodic()`` will run every 20 milliseconds (50 times per second) while the robot is on. This is regardless of if the robot is enabled or disabled. Here, it is doing two things. First, it logs any information it can from the robot to be viewed later (this is a function of the swerve template). Then, much more importantly, it runs the CommandScheduler. The Command Scheduler is, according to the WPILib documentation:
 
-> responsible for actually running commands. Each iteration (ordinarily once per 20ms), the scheduler polls all registered buttons, schedules commands for execution accordingly, runs the command bodies of all scheduled commands, and ends those commands that have finished or are interrupted.<sup>1</sup>
+> responsible for actually running commands. Each iteration (ordinarily once per 20ms), the scheduler polls all registered buttons, schedules commands for execution accordingly, runs the command bodies of all scheduled commands, and ends those commands that have finished or are interrupted.(1)
 
 We will go over this in more detail later. (This is probably the most important thing that Robot.java does)
 
