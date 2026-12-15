@@ -1,7 +1,7 @@
 # Module 01 - Course Introduction
 This first module (modules sound more fancy than lessons) will introduce you to the Coderunner GUI, including AdvantageScope and the Simulated Driver Station. While not everything will be exactly the same as working with an actual robot, this is the closest you could possibly get. The lesson format is also explained here.
 
-![The main Coderunner interface. It features a VSCodium pane, AdvantageScope pane, and Driver Station pane.](/intro/images/Coderunner%20Interface.png)
+![The main Coderunner interface. It features a VSCodium pane, AdvantageScope pane, and Driver Station pane.](./images/Coderunner%20Interface.png)
 
 Each lesson will be loaded as a project in **VSCodium**, which is the text editor/IDE for this course. VSCodium is located in the top left pane of Coderunner. Each lesson will be built off of the SwerveWithPathplanner template from Cross The Road Electronics. The template includes code for a full swerve drivebase, along with setup for autonomous routines. This is the template that we've been using for multiple years on our actual robots, though it is modified significantly during the season.
 
@@ -31,4 +31,4 @@ The rest of this lesson will have you start the simulated robot and display it i
 6. Disable the robot and stop the simulation.
 7. **Extra:** Open the PathPlanner pane and view the path named SimplePath.
 
-![AdvantageScope window when finished with the lesson.](/intro/images/AdvantageScope-Finished.png)
+![AdvantageScope window when finished with the lesson.](./images/AdvantageScope-Finished.png)
