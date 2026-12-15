@@ -8,6 +8,14 @@
 			"subdir": "intro",
 			"kind": "robot",
 			"order": 10
+		},
+		{
+			"id": "structure",
+			"title": "Module 02 - Robot-Code Structure",
+			"description": "Introduces the robot file structure and the purpose of different files and directories.",
+			"subdir": "structure",
+			"kind": "robot",
+			"order": 20
 		}
 	]
 }
