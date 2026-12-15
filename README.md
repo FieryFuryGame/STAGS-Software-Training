@@ -1,7 +1,7 @@
 # STAGS-Software-Training
 
 ## Welcome!
-This course was created to teach students of FRC Team 1262 robot programming. We will go through subsystem structure, command-based programming, motor control, and autonomous modes. By the end of this course, you should have the knowledge needed to program an FRC robot.
+This course was created to teach students of FRC Team 1262 robot programming. We will go through subsystem structure, command-based programming, motor control, and autonomous modes. By the end of this course, you should have the knowledge needed to program an FRC robot. Note that you should have a basic knowledge of Java before beginning.
 
 ## Setup
 The course is run inside of a program named [Coderunner](https://mathewdunne.github.io/CodeRunner/). The software allows you to go through these lesson modules inside your browser, with a code editor and robot sim. **If you have any issues installing or running anything, please speak with a mentor.**
