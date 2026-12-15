@@ -16,6 +16,14 @@
 			"subdir": "structure",
 			"kind": "robot",
 			"order": 20
+		},
+		{
+			"id": "motor",
+			"title": "Module 03 - Motor Control",
+			"description": "Explains how to control TalonFX motors.",
+			"subdir": "motor",
+			"kind": "robot",
+			"order": 30
 		}
 	]
 }

@@ -8,4 +8,9 @@ public class IntakeSubsystem extends SubsystemBase {
         System.out.println("Configuring Motors...");
     }
 
+    @Override
+    public void periodic() {
+        
+    }
+
 }

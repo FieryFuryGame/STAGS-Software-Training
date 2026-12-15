@@ -39,7 +39,7 @@ In Robot.java, there are functions that will run on mode changes, or while a mod
 
 ``teleopInit()`` is triggered every time that the teleop mode is enabled. In this project, it will stop the autonomous command, which might still be driving otherwise.
 
-``robotPeriodic()`` will run every 20 milliseconds while the robot is on. This is regardless of if the robot is enabled or disabled. Here, it is doing two things. First, it logs any information it can from the robot to be viewed later (this is a function of the swerve template). Then, much more importantly, it runs the CommandScheduler. The Command Scheduler is, according to the WPILib documentation:
+``robotPeriodic()`` will run every 20 milliseconds (50 times per second) while the robot is on. This is regardless of if the robot is enabled or disabled. Here, it is doing two things. First, it logs any information it can from the robot to be viewed later (this is a function of the swerve template). Then, much more importantly, it runs the CommandScheduler. The Command Scheduler is, according to the WPILib documentation:
 
 > responsible for actually running commands. Each iteration (ordinarily once per 20ms), the scheduler polls all registered buttons, schedules commands for execution accordingly, runs the command bodies of all scheduled commands, and ends those commands that have finished or are interrupted.<sup>1</sup>
 
@@ -103,15 +103,26 @@ public class ExampleSubsystem extends SubsystemBase {
 }
 ```
 
+Subsystems also have their own periodic function from SubsystemBase. Like the periodic methods in Robot.java, these run every 20 milliseconds. We typically use this method for logging values, and any logic that needs to be updated as the robot runs, but isn't necessarily a control either.
+
+```java
+    @Override
+    public void periodic() {
+        // Logging!
+    }
+```
+
 ## Lesson Completion
 **Files that should be modified:** Constants.java, IntakeSubsystem.java, RobotContainer.java
 1. In Constants.java, create a new class called CANConstants. This class will hold our motor IDs. Create two integer variables, ``intakeRollerMotorID`` and ``intakeDeployMotorID``, with the values 9 and 10, respectively.
 
 2. Locate the ``IntakeSubsystem.java`` class. Make it extend SubsystemBase, and give it a constructor. For now, make the subsystem print "Configuring Motors..." to console when initialized. We will replace this in a later module.
 
-3. In ``RobotContainer.java``, initialize ``IntakeSubsystem`` underneath the drivetrain initialization.
+3. Use the autofill in VSCodium to add a periodic() method. Just begin typing the word periodic, and then press tab when you see it as an option. We will add to this periodic method in the next module.
 
-4. Start simulation and check that the console prints your message.
+4. In ``RobotContainer.java``, initialize ``IntakeSubsystem`` underneath the drivetrain initialization.
+
+5. Start simulation and check that the console prints your message from the intake subsystem.
 
 ### Footnotes
 1. [Command Scheduler explanation from: https://docs.wpilib.org/en/stable/docs/software/commandbased/command-scheduler.html](https://docs.wpilib.org/en/stable/docs/software/commandbased/command-scheduler.html)
