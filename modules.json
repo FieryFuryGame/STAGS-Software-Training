@@ -32,6 +32,14 @@
 			"subdir": "commands",
 			"kind": "robot",
 			"order": 40
+		},
+		{
+			"id": "command-compositions",
+			"title": "Module 05 - Command Compositions",
+			"description": "Explains how commands can be modified and grouped together.",
+			"subdir": "command-compositions",
+			"kind": "robot",
+			"order": 50
 		}
 	]
 }
