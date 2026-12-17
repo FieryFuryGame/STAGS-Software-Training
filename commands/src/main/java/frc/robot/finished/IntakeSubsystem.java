@@ -53,10 +53,12 @@ public class IntakeSubsystem extends SubsystemBase {
 
     public void moveDeploy(double position) {
         deploy.setControl(positionControl.withPosition(position));
+        System.out.println("Moving deploy to " + position);
     }
 
     public void runRoller(double velocity) {
         roller.setControl(velocityControl.withVelocity(velocity));
+        System.out.println("Running roller at speed of " + velocity);
     }
 
     public Command deployIntake() {

@@ -172,7 +172,9 @@ Pretty large lesson, with a lot covered. For the tasks here, everything has been
 
 6. Create a function called ``runRoller()`` that takes a ``double velocity`` as an argument. Inside the function, set the roller motor control to the VelocityVoltage with that velocity.
 
-7. In ``periodic()``, use SmartDashboard to send both motors' speed and position to AdvantageScope.
+7. In both of these functions, add print statements so that you can see when a motor is moved and with what position or velocity.
+
+8. In ``periodic()``, use SmartDashboard to send both motors' speed and position to AdvantageScope.
 
 ### Footnotes
 1. https://yagsl.yassrobotics.com/tune-and-extend/tune-pidf-gains

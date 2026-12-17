@@ -89,7 +89,32 @@ In a race parallel command group, any command finishing will interrupt the other
 commandOne().raceWith(commandTwo(), commandThree());
 ```
 
+## Wait Commands
+I very quickly want to cover wait commands, which are incredibly useful for sequencing. They don't perform an action, but will stall a command group for a certain amount of time, or until a condition is true. You can create one that waits a number of seconds by using the factory function ``Commands.waitSeconds()``.
+
+**Example**:
+```java
+commandOne().andThen(Commands.waitSeconds(5.0), commandTwo())
+```
+
+If you want to wait until a condition is true, you can use ``Commands.waitUntil()``.
+
+**Example**:
+```java
+commandOne().andThen(Commands.waitUntil(() -> motor.getVelocity().getValueAsDouble() > 50.0), commandTwo());
+```
+
 ## Lesson Completion
 **Files that should be modified:**
 
-**Tasks Currently In Development - [Please Hold](https://www.youtube.com/watch?v=jM8XdUNhNmU)**
+For this lesson, we are going to create a command that moves the intake in, and then back out almost immediately after. Pressing this multiple times will hopefully move game pieces more easily through the rest of the robot.
+
+1. Open ``RobotContainer.java``. You will create a button binding on the Y button. The command will trigger when the button is first pressed, and will be a sequential command group. Here are the commands.
+
+- A command that will move the intake in.
+- A command that waits half a second.
+- A command that moves the intake back out.
+
+2. We have a potential issue now. The trigger we created to run the intake roller is now able to very easily interrupt this command. Change the interruption behavior of this command to cancel any incoming commands.
+
+3. Run the sim and test!

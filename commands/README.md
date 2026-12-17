@@ -128,3 +128,5 @@ For this intake, let's assume that the intake roller should always be running if
 5. Create a command to run the roller motor at 75rps, along with one to run the motor at 0rps.
 
 6. At the bottom of the constructor for the subsystem, set ``runRollerTrigger`` to run the roller motor when the condition is true, and stop the roller motor when the condition is false.
+
+7. Run the sim and test! Because this is a simulated environment, the roller trigger sadly won't work, but every other piece will.
