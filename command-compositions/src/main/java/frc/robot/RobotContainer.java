@@ -102,8 +102,6 @@ public class RobotContainer {
         joystick.leftTrigger().onTrue(intake.deployIntake());
         joystick.rightTrigger().onTrue(intake.retractIntake());
 
-        joystick.y().onTrue(intake.retractIntake().andThen(Commands.waitSeconds(.5), intake.deployIntake()));
-
         drivetrain.registerTelemetry(logger::telemeterize);
     }
 

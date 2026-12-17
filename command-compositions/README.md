@@ -115,6 +115,6 @@ For this lesson, we are going to create a command that moves the intake in, and 
 - A command that waits half a second.
 - A command that moves the intake back out.
 
-2. We have a potential issue now. The trigger we created to run the intake roller is now able to very easily interrupt this command. Change the interruption behavior of this command to cancel any incoming commands.
+2. We have a potential issue now. The trigger we created to run the intake roller is now able to very easily interrupt this command. Change the interruption behavior of the commands in the group to cancel any incoming commands.
 
 3. Run the sim and test!
