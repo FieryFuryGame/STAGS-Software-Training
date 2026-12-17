@@ -157,22 +157,22 @@ Pretty large lesson, with a lot covered. For the tasks here, everything has been
 
 1. Remove your print statement from the Intake Subsystem constructor.
 
-1. Create two motors in IntakeSubsystem. Name these motors ``roller`` and ``deploy``. Use the CANConstants you created previously to access the correct motorIDs. Put them both on a CANbus named "omega".
+2. Create two motors in IntakeSubsystem. Name these motors ``roller`` and ``deploy``. Use the CANConstants you created previously to access the correct motorIDs. Put them both on a CANbus named "omega".
 
-2. In the constructor, make a few configuration changes:
+3. In the constructor, make a few configuration changes:
 - Invert the deploy motor and set it to brake
 - Set the roller motor to coast
 - For the deploy, add Motion Magic configs. Velocity: 80, Acceleration: 200, Jerk: 1000
 - Configure both motors with slot 0 configs. KP: .2, KI: 0, KD: .124, KV: 5, KA: 10
 - Apply the corresponding configurations to both.
 
-3. Create a VelocityVoltage control (velocity 0, slot 0), and a MotionMagicVoltage control (position 0, slot 0).
+4. Create a VelocityVoltage control (velocity 0, slot 0), and a MotionMagicVoltage control (position 0, slot 0).
 
-4. Create a function called ``moveDeploy()`` that takes a ``double position`` as an argument. Inside the function, set the deploy motor control to the MotionMagicVoltage with that position.
+5. Create a function called ``moveDeploy()`` that takes a ``double position`` as an argument. Inside the function, set the deploy motor control to the MotionMagicVoltage with that position.
 
-5. Create a function called ``runRoller()`` that takes a ``double velocity`` as an argument. Inside the function, set the roller motor control to the VelocityVoltage with that velocity.
+6. Create a function called ``runRoller()`` that takes a ``double velocity`` as an argument. Inside the function, set the roller motor control to the VelocityVoltage with that velocity.
 
-6. In ``periodic()``, use SmartDashboard to send both motors' speed and position to AdvantageScope.
+7. In ``periodic()``, use SmartDashboard to send both motors' speed and position to AdvantageScope.
 
 ### Footnotes
 1. https://yagsl.yassrobotics.com/tune-and-extend/tune-pidf-gains

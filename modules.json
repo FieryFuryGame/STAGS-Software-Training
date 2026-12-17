@@ -24,6 +24,14 @@
 			"subdir": "motor",
 			"kind": "robot",
 			"order": 30
+		},
+		{
+			"id": "commands",
+			"title": "Module 04 - Commands and Triggers",
+			"description": "Explains how to create and execute commands.",
+			"subdir": "commands",
+			"kind": "robot",
+			"order": 40
 		}
 	]
 }
