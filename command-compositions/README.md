@@ -105,7 +105,7 @@ commandOne().andThen(Commands.waitUntil(() -> motor.getVelocity().getValueAsDoub
 ```
 
 ## Lesson Completion
-**Files that should be modified:**
+**Files that should be modified:** RobotContainer.java
 
 For this lesson, we are going to create a command that moves the intake in, and then back out almost immediately after. Pressing this multiple times will hopefully move game pieces more easily through the rest of the robot.
 
